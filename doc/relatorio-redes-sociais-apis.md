@@ -98,7 +98,7 @@ Publicaçêo via **API REST + Node.js**.
 ## Infraestrutura do Projeto
 
 ```
-redessociais/
+arckhe-redessociais/
 ├── docker-compose.yml     # Postiz + PostgreSQL + Redis
 ├── .env.example           # Template de variáveis
 ├── .env                   # Variáveis reais (nêo comitar)
