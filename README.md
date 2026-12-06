@@ -1,4 +1,4 @@
-[![arckhe-redessociais — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-redessociais/)
+[![arckhe-redessociais — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-redessociais/guia/)
 
 # Redes Sociais — Publicação Automática
 
